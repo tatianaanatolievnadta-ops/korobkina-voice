@@ -83,6 +83,7 @@ a { color: inherit; text-decoration: none; }
   border-bottom-color: var(--line);
 }
 .logo { display: flex; align-items: center; gap: 12px; background: none; border: 0; padding: 0; cursor: pointer; }
+.logo__img { height: 54px; width: auto; display: block; }
 .logo__mark {
   width: 38px;
   height: 38px;
@@ -528,6 +529,21 @@ h1 em, .card h2 em, .finale em { font-style: italic; color: var(--gold-2); }
   transform: translateY(140%);
   transition: transform 0.4s var(--ease);
 }
+.made {
+  position: fixed;
+  z-index: 45;
+  left: 14px;
+  bottom: 14px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(230, 203, 145, 0.4);
+  background: rgba(16, 14, 12, 0.78);
+  color: #e6cb91;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  backdrop-filter: blur(10px);
+}
+.made:hover { color: white; }
 .dock.is-on { transform: none; }
 .dock .btn { width: 100%; min-height: 48px; }
 
@@ -564,6 +580,7 @@ h1 em, .card h2 em, .finale em { font-style: italic; color: var(--gold-2); }
   .review { margin-top: 12px; }
   .offer { flex-basis: 86vw; min-height: 0; }
   .dock { display: grid; }
+  .made { bottom: 84px; }
   .footer { padding-bottom: 96px; }
   .reel__meta { left: 22px; right: auto; bottom: 22px; }
 }
